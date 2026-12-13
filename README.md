@@ -1,1 +1,1 @@
-# These are scripts i have made for hoopz for you to look at and learn how hoopz work.
+# This repository is my whole portfolio, i just make whatever comes to mind.
